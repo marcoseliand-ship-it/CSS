@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada Divertida</title>
+    <link rel="stylesheet" href="codigocss.css">
+    <script src="./codigojs.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎓 Tabuada Divertida</h1>
+        <p class="subtitulo">Aprenda matemática brincando!</p>
+
+        <div class="card">
+
+            <h2 id="pergunta">2 x 2 = ?</h2>
+
+            <input type="number" id="resposta" placeholder="Digite a resposta">
+
+            <button onclick="verificarResposta()">
+                Verificar
+            </button>
+
+            <p id="mensagem"></p>
+
+            <div class="pontuacao">
+                ⭐ Pontos: <span id="pontos">0</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./codigojs.js"></script>
+</body>
+</html>

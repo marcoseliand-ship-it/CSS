@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafios de Lógica - Nível Fácil</title>
+  <link rel="stylesheet" href="./desafios-logica-facil.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Desafios de Lógica • Nível Fácil</h1>
+      <p class="subtitle">Resolva os desafios e ganhe pontos. Boa sorte! 🚀</p>
+    </header>
+
+    <section class="hud" aria-label="Pontuação">
+      <div class="hud-item">
+        <span class="hud-label">Desafio</span>
+        <span id="hudDesafio" class="hud-value">1/8</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Pontuação</span>
+        <span id="hudPontos" class="hud-value">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Erros</span>
+        <span id="hudErros" class="hud-value">0</span>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Questão atual">
+      <h2 id="questaoTitulo">Desafio</h2>
+      <p id="questaoTexto" class="questao-texto"></p>
+
+      <div class="input-row">
+        <label class="input-label" for="resposta">Sua resposta:</label>
+        <input id="resposta" class="input" type="number" step="any" autocomplete="off" />
+        <button id="btnVerificar" class="btn">Verificar</button>
+      </div>
+
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <div class="actions">
+        <button id="btnProximo" class="btn btn-secondary" disabled>Próximo</button>
+        <button id="btnReset" class="btn btn-ghost">Reiniciar</button>
+      </div>
+
+      <p class="dica" id="dicaTexto"></p>
+    </section>
+
+    <footer class="footer">
+      <small>
+        Dica: preste atenção nos <b>“se… então”</b>, nas comparações e nas sequências.
+      </small>
+    </footer>
+  </main>
+
+  <script src="./desafios-logica-facil.js"></script>
+</body>
+</html>
+
